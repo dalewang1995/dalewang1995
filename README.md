@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm fish95
 
-<!--
-**dalewang1995/dalewang1995** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+记录产品、代码与生活里值得留下的东西。
 
-Here are some ideas to get you started:
+- 博客：[coderw.cn](https://www.coderw.cn)
+- X：[dalewang1995](https://x.com/dalewang1995)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 在维护的项目
+
+| 项目 | 简介 |
+| --- | --- |
+| [Banker-s-Algorithm](https://github.com/dalewang1995/Banker-s-Algorithm) | 银行家算法演示 |
+| [OS_MultistageFeedbackQueue](https://github.com/dalewang1995/OS_MultistageFeedbackQueue) | 多级反馈队列调度 |
+| [node_project](https://github.com/dalewang1995/node_project) | Node.js 练习 |
+| [snake](https://github.com/dalewang1995/snake) | 贪吃蛇 |
+| [Personal2048](https://github.com/dalewang1995/Personal2048) | 2048 |
