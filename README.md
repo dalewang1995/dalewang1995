@@ -2,7 +2,7 @@
 
 Notes on building products, writing code, and living with less noise.
 
-- Blog: [coderw.cn](https://www.coderw.cn)
+- Blog: [coderw.cn](https://www.fish95.com)
 - X: [@dalewang1995](https://x.com/dalewang1995)
 
 ### Selected projects
@@ -22,7 +22,7 @@ Notes on building products, writing code, and living with less noise.
 
 记录产品、代码与生活里值得留下的东西。
 
-- 博客：[coderw.cn](https://www.coderw.cn)
+- 博客：[coderw.cn](https://www.fish95.com)
 - X：[@dalewang1995](https://x.com/dalewang1995)
 
 ### 在维护的项目
